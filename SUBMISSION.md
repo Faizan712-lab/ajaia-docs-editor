@@ -6,8 +6,8 @@
 | --- | --- |
 | Live product | https://ajaia-docs-editor-beta.vercel.app |
 | GitHub repository | https://github.com/Faizan712-lab/ajaia-docs-editor |
-| Walkthrough video | [PASTE_VIDEO_URL_HERE] |
-| Google Drive folder | [PASTE_DRIVE_FOLDER_URL_HERE] |
+| Walkthrough video | https://www.loom.com/share/d0c9b8d72644487c90af6a5d81ce96d2 |
+| Google Drive folder | https://drive.google.com/drive/folders/1r6jie1H76vDMnGHycoRP5Zw9sPWTlBN3?usp=drive_link |
 
 ## Quick review
 
@@ -37,5 +37,5 @@ The demo uses selectable accounts. It leaves out real authentication, Word files
 | `ARCHITECTURE.md` | Data model, request flow and design decisions |
 | `AI_WORKFLOW.md` | How I used AI and verified the results |
 | `SUBMISSION.md` | This reviewer guide |
-| `VIDEO_LINK.txt` | Walkthrough video link placeholder |
+| `VIDEO_LINK.txt` | Walkthrough video link |
 | `screenshots/` | `dashboard.png`, `editor.png` and `share-modal.png` at 1440 x 900 |
